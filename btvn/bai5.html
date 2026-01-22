@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+   
+    <style>{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+
+}
+.header{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 40px;
+}
+.header .center{
+    display: flex;
+    gap: 80px;
+}
+.header .color{
+    font-size: 20px;
+    font-weight: bold;
+    color: rgb(96, 57, 238);
+}
+.header .size{
+    font-size: 30px;
+}
+.header .line{
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+@media screen and (max-width:720px){
+    .header{
+        display: flex;
+        flex-wrap: wrap;
+    }
+    .header .center{
+        
+        display: flex;
+        flex-wrap: wrap;
+        flex-direction: column;
+    }
+}
+</style>
+</head>
+<body>
+    <header class="header">
+        <h1>Thống kê học tập</h1>
+        <div class="center">
+            <div class="line">
+                <p></p>
+                <p></p>
+                <p></p>
+            </div>
+            <div class="line">
+                <p class="size">🥞</p>
+                <p class="color">4</p>
+                <p>tổng khoá học</p>
+            </div>
+            <div class="line">
+                <p class="size">🍞</p>
+                <p class="color">2</p>
+                <p>đang học</p>
+            </div>
+            <div class="line">
+                <p class="size">🥐</p>
+                <p class="color">1</p>
+                <p>hoàn thành </p>
+            </div>
+            <div class="line">
+                <p class="size">🥨</p>
+                <p class="color">43</p>
+                <p>giờ học</p>
+            </div>
+            <div class="line">
+                <p class="size">🥯</p>
+                <p class="color">1</p>
+                <p>chứng chỉ</p>
+            </div>
+            
+        </div>
+    </header>
+</body>
+</html>
